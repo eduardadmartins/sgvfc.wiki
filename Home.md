@@ -5,15 +5,17 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
-- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar inscrições](./CdU001)
+- [CdU002 - Gerenciar distribuição de trabalho](./CdU002)
+- [CdU003 - Gerenciar chamadas](./CdU003)
+- [CdU004 - Gerar planilha de certificados](./CdU004)
+- [CdU005 - Definir períodos](./CdU005)
+- [CdU006 - Gerenciar evento](./CdU006)
+- [CdU007 - Autenticar usuário](./CdU007)
+- [CdU008 - Consultar presença](./CdU008)
+- [CdU009 - Solicitar presença](./CdU009)
+- [CdU010 - Consultar períodos de trabalho](./CdU010)
+- [CdU011 - Definir disponibilidade](./CdU011)
 ### Teste de Software
- - 
+ 
 
