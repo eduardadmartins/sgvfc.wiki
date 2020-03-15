@@ -5,7 +5,15 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- -
+ - [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
+- [CdU001 - Consultar Inscrições](./CdU001)
 ### Teste de Software
  - 
 
