@@ -16,4 +16,4 @@
 - [CdU010 - Consultar períodos de trabalho](./CdU010)
 - [CdU011 - Definir disponibilidade](./CdU011)
 
- ### [Teste da API do Moodle no Heroku] (http://tranquil-wave-94399.herokuapp.com/)
+ ### [Teste da API do Moodle no Heroku](http://tranquil-wave-94399.herokuapp.com/)
