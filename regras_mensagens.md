@@ -31,6 +31,8 @@ O sistema deve exibir uma lista com todas as chamadas do evento, permitindo que 
 Juntamente com os locais específicos onde o voluntário trabalhará, o sistema apresentará um mapa do campus para auxiliar na pontualidade dos voluntários.
 ### RNG012 
 Os turnos devem conter um limite de voluntários definido pelo coordenador para que exista uma distribuição melhor dos inscritos nas diferentes chamadas. O voluntário deve obrigatoriamente selecionar quatro turnos. No caso de menos de quatro turnos estiverem disponíveis, mais vagas serão disponibilizadas em outros turnos.
+### RNG013 
+As mensagens mais recentes serão exibidas no topo.
 
 ## 2. Mensagens do Sistema  
 
@@ -70,3 +72,9 @@ As salas onde você ajudará ainda não foram definidas. Todas as atividades aco
 Definir disponibilidade?
 ### MSG018 
 Disponibilidade definida com sucesso.
+### MSG019
+Publicar nova comunicação?
+### MSG020 
+Excluir comunicação?
+### MSG021 
+Salvar edição?
