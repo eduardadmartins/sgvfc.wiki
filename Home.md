@@ -17,3 +17,4 @@
 - [CdU011 - Definir disponibilidade](./CdU011)
 
  ### [Teste da API do Moodle no Heroku](http://tranquil-wave-94399.herokuapp.com/)
+ ### [Modelo físico do ER gerado pelo brModelo](https://github.com/eduardadmartins/sgvfc/blob/master/brmodelo/modeloFisicoTCC.sql)
