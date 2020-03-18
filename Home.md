@@ -15,6 +15,8 @@
 - [CdU009 - Solicitar presença](./CdU009)
 - [CdU010 - Consultar períodos de trabalho](./CdU010)
 - [CdU011 - Definir disponibilidade](./CdU011)
+- [CdU012 - Visualizar mensagens](./CdU012)
+- [CdU013 - Consultar mensagens](./CdU013)
 
  ### [Teste da API do Moodle no Heroku](http://tranquil-wave-94399.herokuapp.com/)
  ### [Modelo físico do ER gerado pelo brModelo](https://github.com/eduardadmartins/sgvfc/blob/master/brmodelo/modeloFisicoTCC.sql)
