@@ -29,12 +29,14 @@
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Datas.png)
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Locais.png)
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Presen%C3%A7a%20(Alternate%20532q).png)
+![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Comunica%C3%A7%C3%A3o.png)
 
 ### Administrador
 
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Inscri%C3%A7%C3%B5es.png)
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Dados%20Inscri%C3%A7%C3%A3o%20.png)
 ![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Gr%C3%A1ficos.png)
+![](https://github.com/eduardadmartins/sgvfc/blob/master/docs/Comunica%C3%A7%C3%A3o%20-%20Administrador.png)
 
 ## Alocação 
 
